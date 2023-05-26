@@ -1,3 +1,6 @@
-# Welcome to the modern-controls-wpf wiki!
+# Welcome to the Modern Controls WPF Wiki!
 
-> ⚠️ Under Construction ⚠️
+### Table of Contents
+- Getting Started
+- Controls
+- Theme Manager
