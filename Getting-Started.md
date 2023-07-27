@@ -30,12 +30,26 @@ Add the Resources to App.xaml. **Order is Important!**
     </Application.Resources>
 ```
 
+Add this to your App.xaml.cs
+```csharp
+public partial class App : Application
+    {
+        protected override void OnStartup(StartupEventArgs e)
+        {
+            // Add this line
+            InitializeComponent();
+            
+            base.OnStartup(e);
+        }
+    }
+```
+
 Add the following to your window
 ```xaml
 xmlns:russkyc="clr-namespace:org.russkyc.moderncontrols;assembly=Russkyc.ModernControls.WPF"
 ```
 
-Sample Usage
+## Sample Usage
 ```xaml
 <russkyc:ModernButton Width="70" Text="Modern Button" />
 ```
