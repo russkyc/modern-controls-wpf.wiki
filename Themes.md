@@ -8,12 +8,6 @@
 
 ### Using the Theme Manager
 
-> **Breaking Changes in 1.5.2**
-> - `ThemeManager` is now uses `Instance`
-> - There are now 2 Theme resources. `Base Theme` corresponds to the overall base(dark/light) and `ColorTheme` corresponds to the theme colors (blue/red/etc.)
-> - Default Base Themes are now located in `pack://application:,,,/Russkyc.ModernControls.WPF;component/Themes/BaseTheme/`
-> - Color Themes are in `pack://application:,,,/Russkyc.ModernControls.WPF;component/Themes/ColorThemes/`
-
 Imports
 ```csharp
 using org.russkyc.moderncontrols.Helpers;
